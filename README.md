@@ -1,6 +1,6 @@
 # Food Munch
 
-A responsive food ordering website built with HTML, CSS, Bootstrap and JavaScript.
+A responsive food ordering website built with HTML, CSS, Bootstrap.
 
 ## Live Demo
 https://shreechakrapani.github.io/food-munch/
