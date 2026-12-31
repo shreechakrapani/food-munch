@@ -3,7 +3,7 @@
 A responsive food ordering website built with HTML, CSS, Bootstrap.
 
 ## Live Demo
-https://shreechakrapani.github.io/food-munch/
+https://shreechakrapani.github.io/food-munch/ 
 
 ## Features
 - Home page with offers, delivery and payment details
